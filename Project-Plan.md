@@ -1,42 +1,22 @@
-| Project: **tikrSearch** |
- |
- | ![](RackMultipart20200822-4-tepbv9_html_2fc4e5891c196357.png) |
-| --- | --- | --- | --- |
-
 # **Project One:** [**tkrSearch**](https://github.com/bhagatabhijeet/tkrsearch)
 
-|
-## **#**
- |
 ## **Team Members** (a-z first name)
- |
+
+|#|Name|
 | --- | --- |
 | 1 | Abhijeet Bhagat |
 | 2 | Jeff Hogg |
 | 3 | Muhammad Kamran |
 | 4 | Varune Harnarine |
 
-## **Your Project Links:**
+## **Project Links:**
 
-| Code Repo URL: |
-| --- |
-| [https://github.com/bhagatabhijeet/tkrsearch](https://github.com/bhagatabhijeet/tkrsearch) |
+* Code Repo URL: [https://github.com/bhagatabhijeet/tkrsearch](https://github.com/bhagatabhijeet/tkrsearch)
+* Deployed URL: [https://bhagatabhijeet.github.io/tkrsearch/index.html](https://bhagatabhijeet.github.io/tkrsearch/index.html)
 
-##
-
-
-| Deployed URL: |
-| --- |
-| [https://bhagatabhijeet.github.io/tkrsearch/index.html](https://bhagatabhijeet.github.io/tkrsearch/index.html) |
-
-##
-
-
-| Link to Github Projects Board and Wiki : |
-| --- |
-|
-- Project :[https://github.com/bhagatabhijeet/tkrsearch/projects/1](https://github.com/bhagatabhijeet/tkrsearch/projects/1)
-- Wiki :[https://github.com/bhagatabhijeet/tkrsearch/wiki](https://github.com/bhagatabhijeet/tkrsearch/wiki)
+## Link to Github Projects Board and Wiki : 
+* Project :[https://github.com/users/bhagatabhijeet/projects/1](https://github.com/users/bhagatabhijeet/projects/1)
+* Wiki :[https://github.com/bhagatabhijeet/tkrsearch/wiki](https://github.com/bhagatabhijeet/tkrsearch/wiki)
  |
 
 ## **Project Week Timeline:**
@@ -60,35 +40,34 @@
 3. Merges in master branch will happen only after at least 1 person reviews.
 4. Anyone can be assigned as a **reviewer**.
 
-| **Git Commit #** |
-| --- |
-|
-1. Terse and to the point conveying what was done probably in present tense.
-2. Mention the task id /issue id if available in the comment e.g git commit -m &quot;bug-1 fix container width&quot;
-3. Refer: [https://medium.com/@nawarpianist/git-commit-best-practices-dab8d722de99](https://medium.com/@nawarpianist/git-commit-best-practices-dab8d722de99)
- |
+|#| **Git Commit #** |
+| --- | --- |
+|1.| Terse and to the point conveying what was done probably in present tense.|
+|2.| Mention the task id /issue id if available in the comment e.g git commit -m &quot;bug-1 fix container width&quot;|
+|3.| Refer: [https://medium.com/@nawarpianist/git-commit-best-practices-dab8d722de99](https://medium.com/@nawarpianist/git-commit-best-practices-dab8d722de99)|
+
+---
 
 ## **Stuck time ( How long until you consult a teammate?):**
 
 - **1 hour**
+---
 
 ## **Team Working Agreements:**
 
-|
- |
 | --- |
-| **During Sprint Do The Following:**
-- Daily Scrum Call - 5mins
-- Team members attend daily stand ups @ 6:30pm (T,TH) 10am (sat)
-- We will be expected to be working on Sun and M,W,F (is this true?)
-- Should a team member have a conflict, s/he/they updates the slack team channel in advance of the meeting
-- We believe in in the value of planning collectively as a team
-- Every Team Member is engaged and involved.
-- Every Team Member is committed to the value of the application over individual recognition.
-- Every Team Member will practice active listening
-- Every Team Member will be directly engaged with the work - not answer texts or phone calls, social media, or other off-topic material (with the exception of emergencies -which will be communicated to the team)
+| **During Sprint Do The Following:**|
+|- Daily Scrum Call - 5mins|
+|- Team members attend daily stand ups @ 6:30pm (T,TH) 10am (sat)|
+|- We will be expected to be working on Sun and M,W,F (is this true?)|
+|- Should a team member have a conflict, s/he/they updates the slack team channel in advance of the meeting|
+|- We believe in in the value of planning collectively as a team|
+|- Every Team Member is engaged and involved.|
+|- Every Team Member is committed to the value of the application over individual recognition.|
+|- Every Team Member will practice active listening|
+|- Every Team Member will be directly engaged with the work - not answer texts or phone calls, social media, or other off-topic material (with the exception of emergencies -which will be communicated to the team)|
 
- |
+---
 
 ## **Agile Stand-Ups:**
 
@@ -139,15 +118,15 @@ Scrum Goals :
 | 3 as a investor and user of TikrSearch app | I want to search a stock/ currency ticker | The data is presented to me. |
 | 4 As a frequent visitor to this app | I want to save last few searches | So that I continue from where i left last time |
 
+---
+
 ## **Stretch Goals**
 
 | Task |
 | --- |
 | 1. Implement charting lib |
-|
- |
-|
- |
+
+---
 
 ## **Planning: Technology**
 
