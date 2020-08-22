@@ -21,7 +21,7 @@
 ## Link to Github Projects Board and Wiki : 
 * Project :[https://github.com/users/bhagatabhijeet/projects/1](https://github.com/users/bhagatabhijeet/projects/1)
 * Wiki :[https://github.com/bhagatabhijeet/tkrsearch/wiki](https://github.com/bhagatabhijeet/tkrsearch/wiki)
- |
+
 
 ## **Project Week Timeline:**
 
@@ -59,17 +59,17 @@
 
 ## **Team Working Agreements:**
 
-| --- |
 | **During Sprint Do The Following:**|
-|- Daily Scrum Call - 5mins|
-|- Team members attend daily stand ups @ 6:30pm (T,TH) 10am (sat)|
-|- We will be expected to be working on Sun and M,W,F (is this true?)|
-|- Should a team member have a conflict, s/he/they updates the slack team channel in advance of the meeting|
-|- We believe in in the value of planning collectively as a team|
-|- Every Team Member is engaged and involved.|
-|- Every Team Member is committed to the value of the application over individual recognition.|
-|- Every Team Member will practice active listening|
-|- Every Team Member will be directly engaged with the work - not answer texts or phone calls, social media, or other off-topic material (with the exception of emergencies -which will be communicated to the team)|
+| --- |
+| Daily Scrum Call - 5mins |
+| Team members attend daily stand ups @ 6:30pm (T,TH) 10am (sat) |
+| We will be expected to be working on Sun and M,W,F (is this true?) |
+| Should a team member have a conflict, s/he/they updates the slack team channel in advance of the meeting |
+| We believe in in the value of planning collectively as a team |
+| Every Team Member is engaged and involved |
+| Every Team Member is committed to the value of the application over individual recognition.|
+| Every Team Member will practice active listening |
+| Every Team Member will be directly engaged with the work - not answer texts or phone calls, social media, or other off-topic material (with the exception of emergencies -which will be communicated to the team) |
 
 ---
 
