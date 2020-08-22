@@ -1,5 +1,9 @@
 # **Project One:** [**tkrSearch**](https://github.com/bhagatabhijeet/tkrsearch)
 
+<div align="center">
+<img src="https://raw.githubusercontent.com/bhagatabhijeet/tkrsearch/master/images/logo_large.png"/>
+</div>
+
 ## **Team Members** (a-z first name)
 
 |#|Name|
